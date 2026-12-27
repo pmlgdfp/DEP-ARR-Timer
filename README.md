@@ -1,0 +1,116 @@
+# DEP ARR Timer
+
+Seconds until each arrival and since each departure.
+
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/DEP-ARR-Timer-Manual-EN.pdf)
+
+![DEP ARR Timer](images/dep-arr-timer.png)
+
+### What it is
+
+The **ARR / DEP Timer** is a 180-second ruler. Arrivals go down to zero, which is the runway. Departures go up from it.
+
+### What it is for
+
+- See whether a departure fits between two arrivals.
+
+### What you need
+
+- EuroScope 3.2 (Windows) with the package of your vACC working.
+
+## Installation
+
+### What there is to download
+
+Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+
+| File | What it is for |
+|---|---|
+| [`DEP-ARR-Timer-Setup.exe`](download/DEP-ARR-Timer-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`DEP-ARR-Timer.zip`](download/DEP-ARR-Timer.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
+| [`DEP-ARR-Timer.dll`](download/DEP-ARR-Timer.dll?raw=true) | Only the plug-in. |
+
+### With the installer
+
+1. Close EuroScope.
+2. Open **DEP-ARR-Timer-Setup.exe**. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. Choose the **Plugins** folder of the package of your vACC, inside the EuroScope folder (for example, `EuroScope\LPPC\Plugins`).
+4. Press **Install** and wait until it ends.
+
+### By hand
+
+1. Close EuroScope.
+2. Copy **DEP-ARR-Timer.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
+
+### Loading the plug-in in EuroScope
+
+1. Open EuroScope and press **OTHER SET**, then **Plug-ins...**
+2. Press **Load** and choose **DEP-ARR-Timer.dll**.
+3. Click **DEP ARR Timer** in the list at the top. Below it, move the displays where you want to see it (for example, **Ground Radar display**) from the list **Forbidden to draw on types** to the list **Allowed to draw on types**, with the **<<** button.
+4. Press **Close**. When you close EuroScope, accept saving the profile.
+
+> [!TIP]
+> You can have several parts loaded at the same time: they join by themselves and do not disturb each other. If you want all of them at once, use the project **Radar-Tools**, which has everything in one file.
+
+### Updating and removing
+
+**To update:** close EuroScope and install over it, or replace **DEP-ARR-Timer.dll** with the new one. The positions of the windows are kept.
+
+**To remove:** in **OTHER SET** > **Plug-ins...**, select **DEP ARR Timer**, press **Unload** and delete the file. EuroScope goes back to what it was: none of its files are changed.
+
+### Which airport
+
+The plug-in works with the airport of your callsign: with `LPPT_TWR` it is Lisbon, with `EGLL_GND` it is Heathrow. If the callsign does not tell (at a centre, for example), it uses the airport of the active runway in EuroScope.
+
+To choose by hand, type `.LFRAIRPORT` and the ICAO code, for example `.LFRAIRPORT EGLL`. `.LFRAIRPORT` alone goes back to automatic.
+
+## The window
+
+### The timer
+
+![The timer](images/dep-arr-timer-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | **ARR**: seconds until the arrival touches the runway. |
+| **2** | **DEP**: seconds since the departure started its take-off. |
+| **3** | A flight, linked to the second where it is. |
+| **4** | Pull to change the size. |
+
+## Step by step
+
+### Opening and closing
+
+1. Type `.LFRTIMER` and press <kbd>Enter</kbd>. The ruler appears.
+2. Drag the title bar to where you want it.
+3. Next time it opens in the same place, open or closed as you left it.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `.LFRTIMER` | Opens or closes the ruler. |
+| `.LFRTIMER 180` | Seconds shown by the ruler. |
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| Nothing appears on the radar. | In **OTHER SET** > **Plug-ins...** check that the display you are using is in the list **Allowed to draw on types**. |
+| EuroScope says that it cannot load the plug-in. | Right-click the `.dll` file > **Properties** > tick **Unblock** > **OK**. Windows blocks files that come from the internet. |
+
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/DEP-ARR-Timer/issues) with the EuroScope version, what you did and what appeared. A picture of the screen helps a lot.
+
+## Source code
+
+The code is in [`src`](src). All the tools come from the same code: the name of the DLL tells which part is switched on (the table is in `mod199.h`).
+
+To build it: Python 3 with `pip install ziglang`, the file `EuroScopePlugIn.h` (EuroScope plug-in development files) in the folder `src/inc`, and then
+
+```
+bash src/build.sh DEP-ARR-Timer
+```
+
+## Licence
+
+GPL-3.0: [LICENSE](LICENSE). The work of other people is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). For flight simulation only.
