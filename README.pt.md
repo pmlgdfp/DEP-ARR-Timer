@@ -6,6 +6,14 @@ Segundos até cada chegada e desde cada partida.
 
 ![DEP ARR Timer](images/dep-arr-timer.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`DEP-ARR-Timer-Setup.exe`](download/DEP-ARR-Timer-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **DEP-ARR-Timer.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRTIMER` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 O **ARR / DEP Timer** é uma régua de 180 segundos. As chegadas descem até ao zero, que é a pista. As partidas sobem a partir dele.

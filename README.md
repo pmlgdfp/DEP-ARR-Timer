@@ -6,6 +6,14 @@ Seconds until each arrival and since each departure.
 
 ![DEP ARR Timer](images/dep-arr-timer.png)
 
+## Install and use, in short
+
+1. Download [`DEP-ARR-Timer-Setup.exe`](download/DEP-ARR-Timer-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **DEP-ARR-Timer.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRTIMER` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **ARR / DEP Timer** is a 180-second ruler. Arrivals go down to zero, which is the runway. Departures go up from it.
