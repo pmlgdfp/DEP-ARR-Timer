@@ -2,13 +2,15 @@
 
 Segundos até cada chegada e desde cada partida.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/DEP-ARR-Timer-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest) · [Manual em PDF](manual/DEP-ARR-Timer-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-Timer/total?label=downloads)
 
 ![DEP ARR Timer](images/dep-arr-timer.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`DEP-ARR-Timer-Quick.exe`](download/DEP-ARR-Timer-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`DEP-ARR-Timer-Quick.exe`](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest/download/DEP-ARR-Timer-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRTIMER` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -32,14 +34,14 @@ O **ARR / DEP Timer** é uma régua de 180 segundos. As chegadas descem até ao 
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`DEP-ARR-Timer-Quick.exe`](download/DEP-ARR-Timer-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`DEP-ARR-Timer-Setup.exe`](download/DEP-ARR-Timer-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`DEP-ARR-Timer.zip`](download/DEP-ARR-Timer.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`DEP-ARR-Timer.dll`](download/DEP-ARR-Timer.dll?raw=true) | Só o plugin. |
+| [`DEP-ARR-Timer-Quick.exe`](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest/download/DEP-ARR-Timer-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`DEP-ARR-Timer-Setup.exe`](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest/download/DEP-ARR-Timer-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`DEP-ARR-Timer.zip`](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest/download/DEP-ARR-Timer.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`DEP-ARR-Timer.dll`](https://github.com/pmlgdfp/DEP-ARR-Timer/releases/latest/download/DEP-ARR-Timer.dll) | Só o plugin. |
 
 ### Rápido
 
